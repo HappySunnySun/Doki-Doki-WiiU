@@ -18,3 +18,5 @@ Conversion des scripts :
 
 Tests :
 ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ - 0%
+
+Le suivi plus précis du projet peut se fait sur cette page Notion : https://happysunnysun.notion.site/ddlc-wiiu
