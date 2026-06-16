@@ -7,3 +7,14 @@ Depuis un moment j'ai ce projet de vouloir porter Doki Doki Literature Club sur 
 La WiiU ne possède pas d'exécuteur Python, surtout que le jeu de base a été conçu avec Ren'py. Mon plan sera de récupérer tous les fichiers du jeu (assez facile car des repos existent pour pourvoir moder le jeu) et transformer le tout en C++ (langage du processeur et des programmes de la WiiU + Homebrew).
 
 Je bosserai sur la version anglaise du jeu et lorsque tout marchera j'irai sur la version française
+
+# Statut du projet
+
+Mise en place du système :
+⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ - 0%
+
+Conversion des scripts :
+⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ - 0%
+
+Tests :
+⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ - 0%
