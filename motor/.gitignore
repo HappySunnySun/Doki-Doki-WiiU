@@ -1,0 +1,23 @@
+# Binaires compilés
+test_parser
+*.o
+*.out
+
+# Assets extraits du jeu (propriété de Team Salvato, ne pas committer)
+assets/
+extracted/
+script.rpy
+*.rpy
+!tests/**/*.rpy
+
+# venv Python (extraction unrpa/unrpyc)
+venv/
+
+# Fichiers WiiU compilés
+*.rpx
+*.wuhb
+*.elf
+
+# Divers
+.vscode/
+*.swp
